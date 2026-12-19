@@ -2444,11 +2444,11 @@ class ScrParser:
         # 调整画面亮度 特例：func_21(brightness) → 调整画面亮度为{brightness}（参数原样渲染，含运行时变量如 var_0000）
         if no == 0x0015 and len(args) >= 1:
             return '调整画面亮度为%s' % args[0], raw
-        # 关闭对象 特例：func_27(obj_id) → 关闭{obj_id}号对象，释放内存；obj_id=-1 时关闭所有对象
+        # 关闭角色 特例：func_27(char_id) → 关闭{char_id}号角色，释放内存；char_id=-1 时关闭所有角色
         if no == 0x001B and len(args) >= 1:
             if str(args[0]) == '-1':
-                return '关闭所有对象，释放内存', raw
-            return '关闭%s号对象，释放内存' % args[0], raw
+                return '关闭所有角色，释放内存', raw
+            return '关闭%s号角色，释放内存' % args[0], raw
         # 关闭场景 特例：func_59() → 关闭场景，释放内存（完整HEX 073B00FF，无有效参数）
         if no == 0x003B:
             return '关闭场景，释放内存', raw
