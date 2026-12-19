@@ -1,0 +1,489 @@
+=== CODE (.text, RVA = off + 0x1000 imagebase... actually seg1 base=0x1000) ===
+0x00000  _InitDefine
+0x00032  _CheckDefine
+0x000a6  _CopyDefine
+0x00160  _LoadFuncList
+0x004f2  _CheckFunc
+0x0054e  _CompileFunc
+0x0070b  _CompileFunc2
+0x00790  _InitHensuu
+0x007c2  _CheckHensuuType
+0x0081b  _CheckHensuu
+0x00890  _InitJump
+0x008d0  _InitLabel
+0x00902  _CheckLabel
+0x00970  _CreateArgument
+0x00bb9  _ReleaseArgument
+0x00c10  _DebugPrintf
+0x00c3f  _SetErrorTbl
+0x00fc8  _SetErrorTbl2
+0x012b3  _OpenScrFile
+0x01484  _CloseScrFile
+0x01573  _PushStackDat
+0x015e3  _PopStackDat
+0x0164f  _hex2dec
+0x0173f  _CheckNextToken
+0x017ab  _CheckNextToken2
+0x01834  _GetToken
+0x02270  _CheckToken
+0x02443  _ChangeAmount
+0x02488  _WriteConvScript
+0x024b7  _WriteConvScriptAmount
+0x024e6  _WriteConvScriptPoint
+0x02505  _ConvParam
+0x028cb  _ConvParamLabel
+0x02ab9  _SCR_LoadFuncData
+0x02aca  _SCR_Compile
+0x03fb0  _GetBinaryFileSize
+0x04002  _ReadBinaryFile
+0x04089  _ReadBinaryFile2
+0x0410c  _WriteBinaryFile
+0x04180  _EditText
+0x04226  _DropFileOpen
+0x04387  _DialogProc@16
+0x0470a  _DualBootCheck
+0x04773  _WinMain@16
+0x048a0  _timeGetTime@0
+0x048a6  _GlobalAlloc@8
+0x048ac  _OutputDebugStringA@4
+0x048b2  _IsDBCSLeadByte@4
+0x048b8  _Sleep@4
+0x048be  _lstrcmpA@8
+0x048c4  _CloseHandle@4
+0x048ca  _GetFileSize@8
+0x048d0  _CreateFileA@28
+0x048d6  _ReadFile@20
+0x048dc  _SetFilePointer@16
+0x048e2  _WriteFile@20
+0x048e8  _GetLastError@0
+0x048ee  _CreateMutexA@12
+0x048f4  _wsprintfA
+0x048fa  _wvsprintfA@12
+0x04900  _SetWindowTextA@8
+0x04906  _SendMessageA@16
+0x0490c  _SendDlgItemMessageA@20
+0x04912  _PostQuitMessage@4
+0x04918  _DestroyWindow@4
+0x0491e  _GetDlgItemTextA@16
+0x04924  _DispatchMessageA@4
+0x0492a  _TranslateMessage@4
+0x04930  _IsDialogMessageA@8
+0x04936  _GetMessageA@16
+0x0493c  _UpdateWindow@4
+0x04942  _ShowWindow@8
+0x04948  _CreateDialogParamA@20
+0x0494e  _DragAcceptFiles@8
+0x04954  _DragFinish@4
+0x0495a  _DragQueryFileA@16
+0x04960  _strcmp
+0x049f0  _strcpy
+0x04a00  _strcat
+0x04ae0  _strlen
+0x04b5b  _malloc
+0x04b6d  __nh_malloc
+0x04b99  __heap_alloc
+0x04c0d  _free
+0x04c76  _fclose
+0x04ccc  _fread
+0x04db4  __fsopen
+0x04dd4  _fopen
+0x04df0  _memcpy
+0x05125  _atol
+0x051b0  _atoi
+0x051bb  __atoi64
+0x05275  _fwrite
+0x0537f  _sprintf
+0x053d1  _WinMainCRTStartup
+0x054c7  __amsg_exit
+0x05510  ?_set_new_handler@@YAP6AHI@ZP6AHI@Z@Z
+0x05520  ?_query_new_handler@@YAP6AHI@ZXZ
+0x05526  __callnewh
+0x05541  __GetLinkerVersion
+0x0556e  ___heap_select
+0x056b6  __heap_init
+0x05713  __heap_term
+0x057bb  __get_sbh_threshold
+0x057da  __set_sbh_threshold
+0x0588d  ___sbh_heap_init
+0x058d5  ___sbh_find_block
+0x05900  ___sbh_free_block
+0x05c29  ___sbh_alloc_block
+0x05f32  ___sbh_alloc_new_region
+0x05fe3  ___sbh_alloc_new_group
+0x060de  ___sbh_resize_block
+0x063d4  ___sbh_heapmin
+0x064a5  ___sbh_heap_check
+0x067d4  __get_old_sbh_threshold
+0x067da  __set_old_sbh_threshold
+0x067f6  ___old_sbh_new_region
+0x0693a  ___old_sbh_release_region
+0x06990  ___old_sbh_decommit_pages
+0x06a52  ___old_sbh_find_block
+0x06aa9  ___old_sbh_free_block
+0x06aee  ___old_sbh_alloc_block
+0x06cf6  ___old_sbh_alloc_block_from_page
+0x06e1a  ___old_sbh_resize_block
+0x06ec3  ___old_sbh_heap_check
+0x07021  __close
+0x070d4  __freebuf
+0x070ff  _fflush
+0x0713a  __flush
+0x07196  __flushall
+0x0720c  __filbuf
+0x072e5  __read
+0x074db  __openfile
+0x0764b  __getstream
+0x076c3  __isctype
+0x07740  __allmul
+0x07774  __flsbuf
+0x07889  __write
+0x07a36  __output
+0x08240  __cinit
+0x0826d  _exit
+0x0827e  __exit
+0x0828f  __cexit
+0x0829e  __c_exit
+0x08360  __XcptFilter
+0x084e4  __wincmdln
+0x0853c  __setenvp
+0x085f5  __setargv
+0x08842  ___crtGetEnvironmentStringsA
+0x08974  __ioinit
+0x08b1f  __ioterm
+0x08b44  __global_unwind2
+0x08b86  __local_unwind2
+0x08bde  __NLG_Return2
+0x08bee  __abnormal_termination
+0x08c11  __NLG_Notify1
+0x08c1a  __NLG_Notify
+0x08c2d  __NLG_Dispatch
+0x08c3c  __except_handler3
+0x08cf9  __seh_longjmp_unwind@4
+0x08d14  __FF_MSGBANNER
+0x08d4d  __NMSG_WRITE
+0x08ea0  __GET_RTERRMSG
+0x08ed1  _strtol
+0x090f0  _strtoul
+0x09120  _strchr
+0x09126  ___from_strstr_to_strchr
+0x091e0  _strstr
+0x09260  _strncmp
+0x092a0  __chkstk
+0x092a0  __alloca_probe
+0x092d0  _memmove
+0x09610  _memset
+0x09668  __dosmaperr
+0x096cf  __alloc_osfhnd
+0x09764  __set_osfhnd
+0x097db  __free_osfhnd
+0x09855  __get_osfhandle
+0x09892  __open_osfhandle
+0x0992f  __commit
+0x09986  ___initstdio
+0x09a2b  ___endstdio
+0x09a3f  __getbuf
+0x09a83  __lseek
+0x09b1d  __open
+0x09b34  __sopen
+0x09ded  ___crtGetStringTypeA
+0x09f36  __isatty
+0x09f5c  _wctomb
+0x09fd0  __aulldiv
+0x0a040  __aullrem
+0x0a0b5  __ismbbkalnum
+0x0a0c6  __ismbbkprint
+0x0a0d7  __ismbbkpunct
+0x0a0e8  __ismbbalnum
+0x0a0fc  __ismbbalpha
+0x0a110  __ismbbgraph
+0x0a124  __ismbbprint
+0x0a138  __ismbbpunct
+0x0a149  __ismbblead
+0x0a15a  __ismbbtrail
+0x0a16b  __ismbbkana
+0x0a1c3  __setmbcp
+0x0a587  __getmbcp
+0x0a597  ___initmbctable
+0x0a5b3  ___crtMessageBoxA
+0x0a640  _strncpy
+0x0a73e  __toupper
+0x0a746  _toupper
+0x0a812  _calloc
+0x0a8c3  __fcloseall
+0x0a91b  __chsize
+0x0aa61  __fptrap
+0x0aa6a  ___crtLCMapStringA
+0x0acb9  __setmode
+0x0ad30  _HeapAlloc@12
+0x0ad36  _HeapFree@12
+0x0ad3c  _GetModuleHandleA@4
+0x0ad42  _GetStartupInfoA@4
+0x0ad48  _GetCommandLineA@0
+0x0ad4e  _GetVersion@0
+0x0ad54  _ExitProcess@4
+0x0ad5a  _GetModuleFileNameA@12
+0x0ad60  _GetEnvironmentVariableA@12
+0x0ad66  _GetVersionExA@4
+0x0ad6c  _HeapDestroy@4
+0x0ad72  _HeapCreate@12
+0x0ad78  _VirtualFree@12
+0x0ad7e  _VirtualAlloc@16
+0x0ad84  _HeapReAlloc@16
+0x0ad8a  _IsBadWritePtr@8
+0x0ad90  _TerminateProcess@8
+0x0ad96  _GetCurrentProcess@0
+0x0ad9c  _UnhandledExceptionFilter@4
+0x0ada2  _FreeEnvironmentStringsA@4
+0x0ada8  _FreeEnvironmentStringsW@4
+0x0adae  _WideCharToMultiByte@32
+0x0adb4  _GetEnvironmentStrings@0
+0x0adba  _GetEnvironmentStringsW@0
+0x0adc0  _SetHandleCount@4
+0x0adc6  _GetStdHandle@4
+0x0adcc  _GetFileType@4
+0x0add2  _RtlUnwind@16
+0x0add8  _SetStdHandle@8
+0x0adde  _FlushFileBuffers@4
+0x0ade4  _MultiByteToWideChar@24
+0x0adea  _GetStringTypeA@20
+0x0adf0  _GetStringTypeW@16
+0x0adf6  _GetCPInfo@8
+0x0adfc  _GetACP@0
+0x0ae02  _GetOEMCP@0
+0x0ae08  _GetProcAddress@8
+0x0ae0e  _LoadLibraryA@4
+0x0ae14  _SetEndOfFile@4
+0x0ae1a  _LCMapStringA@24
+0x0ae20  _LCMapStringW@24
+0x0ae26  _filelength
+0x0ae26  __filelength
+0x0ae9e  _strlwr
+0x0ae9e  __strlwr
+
+=== DATA (seg2=.rdata? seg3=.data) ===
+seg2 0x00000  __imp__GetModuleHandleA@4
+seg2 0x00004  __imp__GetStartupInfoA@4
+seg2 0x00008  __imp__GlobalAlloc@8
+seg2 0x0000c  __imp__OutputDebugStringA@4
+seg2 0x00010  __imp__IsDBCSLeadByte@4
+seg2 0x00014  __imp__Sleep@4
+seg2 0x00018  __imp__lstrcmpA@8
+seg2 0x0001c  __imp__CloseHandle@4
+seg2 0x00020  __imp__GetFileSize@8
+seg2 0x00024  __imp__CreateFileA@28
+seg2 0x00028  __imp__ReadFile@20
+seg2 0x0002c  __imp__SetFilePointer@16
+seg2 0x00030  __imp__WriteFile@20
+seg2 0x00034  __imp__GetLastError@0
+seg2 0x00038  __imp__CreateMutexA@12
+seg2 0x0003c  __imp__HeapDestroy@4
+seg2 0x00040  __imp__HeapCreate@12
+seg2 0x00044  __imp__GetVersionExA@4
+seg2 0x00048  __imp__SetEndOfFile@4
+seg2 0x0004c  __imp__LoadLibraryA@4
+seg2 0x00050  __imp__GetProcAddress@8
+seg2 0x00054  __imp__GetOEMCP@0
+seg2 0x00058  __imp__GetACP@0
+seg2 0x0005c  __imp__GetCPInfo@8
+seg2 0x00060  __imp__GetStringTypeW@16
+seg2 0x00064  __imp__GetStringTypeA@20
+seg2 0x00068  __imp__MultiByteToWideChar@24
+seg2 0x0006c  __imp__FlushFileBuffers@4
+seg2 0x00070  __imp__SetStdHandle@8
+seg2 0x00074  __imp__RtlUnwind@16
+seg2 0x00078  __imp__GetFileType@4
+seg2 0x0007c  __imp__GetStdHandle@4
+seg2 0x00080  __imp__GetEnvironmentStrings@0
+seg2 0x00084  __imp__SetHandleCount@4
+seg2 0x00088  __imp__FreeEnvironmentStringsW@4
+seg2 0x0008c  __imp__HeapAlloc@12
+seg2 0x00090  __imp__HeapFree@12
+seg2 0x00094  __imp__LCMapStringW@24
+seg2 0x00098  __imp__LCMapStringA@24
+seg2 0x0009c  __imp__GetCommandLineA@0
+seg2 0x000a0  __imp__GetVersion@0
+seg2 0x000a4  __imp__ExitProcess@4
+seg2 0x000a8  __imp__GetModuleFileNameA@12
+seg2 0x000ac  __imp__GetEnvironmentVariableA@12
+seg2 0x000b0  __imp__FreeEnvironmentStringsA@4
+seg2 0x000b4  __imp__WideCharToMultiByte@32
+seg2 0x000b8  __imp__GetEnvironmentStringsW@0
+seg2 0x000bc  __imp__VirtualFree@12
+seg2 0x000c0  __imp__VirtualAlloc@16
+seg2 0x000c4  __imp__HeapReAlloc@16
+seg2 0x000c8  __imp__IsBadWritePtr@8
+seg2 0x000cc  __imp__TerminateProcess@8
+seg2 0x000d0  __imp__GetCurrentProcess@0
+seg2 0x000d4  __imp__UnhandledExceptionFilter@4
+seg2 0x000d8  KERNEL32_NULL_THUNK_DATA
+seg2 0x000dc  __imp__DragFinish@4
+seg2 0x000e0  __imp__DragQueryFileA@16
+seg2 0x000e4  __imp__DragAcceptFiles@8
+seg2 0x000e8  SHELL32_NULL_THUNK_DATA
+seg2 0x000ec  __imp__SetWindowTextA@8
+seg2 0x000f0  __imp__CreateDialogParamA@20
+seg2 0x000f4  __imp__ShowWindow@8
+seg2 0x000f8  __imp__UpdateWindow@4
+seg2 0x000fc  __imp__GetMessageA@16
+seg2 0x00100  __imp__IsDialogMessageA@8
+seg2 0x00104  __imp__TranslateMessage@4
+seg2 0x00108  __imp__DispatchMessageA@4
+seg2 0x0010c  __imp__GetDlgItemTextA@16
+seg2 0x00110  __imp__DestroyWindow@4
+seg2 0x00114  __imp__PostQuitMessage@4
+seg2 0x00118  __imp__SendDlgItemMessageA@20
+seg2 0x0011c  __imp__SendMessageA@16
+seg2 0x00120  __imp__wsprintfA
+seg2 0x00124  __imp__wvsprintfA@12
+seg2 0x00128  USER32_NULL_THUNK_DATA
+seg2 0x0012c  __imp__timeGetTime@0
+seg2 0x00130  WINMM_NULL_THUNK_DATA
+seg2 0x001a4  ??_C@_0BH@PHHF@__GLOBAL_HEAP_SELECTED?$AA@
+seg2 0x001bc  ??_C@_0BF@BBGL@__MSVCRT_HEAP_SELECT?$AA@
+seg2 0x001d4  ___lookuptable
+seg2 0x00230  ??_C@_1O@POHA@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ?$AA?$AA@
+seg2 0x00240  ??_C@_06ONKE@?$CInull?$CJ?$AA@
+seg2 0x00248  ??_C@_0P@GGKG@runtime?5error?5?$AA@
+seg2 0x00258  ??_C@_02PIMC@?$AN?6?$AA@
+seg2 0x0025c  ??_C@_0O@DELO@TLOSS?5error?$AN?6?$AA@
+seg2 0x0026c  ??_C@_0N@OMLL@SING?5error?$AN?6?$AA@
+seg2 0x0027c  ??_C@_0P@OJAK@DOMAIN?5error?$AN?6?$AA@
+seg2 0x0028c  ??_C@_0CF@EANP@R6028?$AN?6?9?5unable?5to?5initialize?5he@
+seg2 0x002b4  ??_C@_0DF@ECGN@R6027?$AN?6?9?5not?5enough?5space?5for?5lo@
+seg2 0x002ec  ??_C@_0DF@FKAC@R6026?$AN?6?9?5not?5enough?5space?5for?5st@
+seg2 0x00324  ??_C@_0CG@DPMN@R6025?$AN?6?9?5pure?5virtual?5function?5c@
+seg2 0x0034c  ??_C@_0DF@CKIP@R6024?$AN?6?9?5not?5enough?5space?5for?5_o@
+seg2 0x00384  ??_C@_0CJ@GGOE@R6019?$AN?6?9?5unable?5to?5open?5console?5@
+seg2 0x003b0  ??_C@_0CB@LBOB@R6018?$AN?6?9?5unexpected?5heap?5error?$AN?6@
+seg2 0x003d4  ??_C@_0CN@FPEG@R6017?$AN?6?9?5unexpected?5multithread?5@
+seg2 0x00404  ??_C@_0CM@OBIC@R6016?$AN?6?9?5not?5enough?5space?5for?5th@
+seg2 0x00430  ??_C@_0CB@HPAL@?$AN?6abnormal?5program?5termination?$AN?6@
+seg2 0x00454  ??_C@_0CM@JOOB@R6009?$AN?6?9?5not?5enough?5space?5for?5en@
+seg2 0x00480  ??_C@_0CK@OIBL@R6008?$AN?6?9?5not?5enough?5space?5for?5ar@
+seg2 0x004ac  ??_C@_0CF@LKPB@R6002?$AN?6?9?5floating?5point?5not?5load@
+seg2 0x004d4  ??_C@_0CF@JPDF@Microsoft?5Visual?5C?$CL?$CL?5Runtime?5Lib@
+seg2 0x004fc  ??_C@_02JJJH@?6?6?$AA@
+seg2 0x00500  ??_C@_0BK@DEOK@Runtime?5Error?$CB?6?6Program?3?5?$AA@
+seg2 0x0051c  ??_C@_03NAME@?4?4?4?$AA@
+seg2 0x00520  ??_C@_0BH@NNCD@?$DMprogram?5name?5unknown?$DO?$AA@
+seg2 0x00538  ??_C@_01A@?$AA?$AA@
+seg2 0x0053c  ??_C@_13A@?$AA?$AA?$AA?$AA@
+seg2 0x0054c  ??_C@_0BD@NJFP@GetLastActivePopup?$AA@
+seg2 0x00560  ??_C@_0BA@GILI@GetActiveWindow?$AA@
+seg2 0x00570  ??_C@_0M@PKCK@MessageBoxA?$AA@
+seg2 0x0057c  ??_C@_0L@HKL@user32?4dll?$AA@
+seg2 0x005a0  __IMPORT_DESCRIPTOR_WINMM
+seg2 0x005b4  __IMPORT_DESCRIPTOR_KERNEL32
+seg2 0x005c8  __IMPORT_DESCRIPTOR_USER32
+seg2 0x005dc  __IMPORT_DESCRIPTOR_SHELL32
+seg2 0x005f0  __NULL_IMPORT_DESCRIPTOR
+seg3 0x00000  ___xc_a
+seg3 0x00004  ___xc_z
+seg3 0x00008  ___xi_a
+seg3 0x00014  ___xi_z
+seg3 0x00018  ___xp_a
+seg3 0x00020  ___xp_z
+seg3 0x00024  ___xt_a
+seg3 0x00028  ___xt_z
+seg3 0x00044  _hensuu_type
+seg3 0x00098  _CmdList
+seg3 0x00278  _enzan
+seg3 0x002c0  _tmp_pt
+seg3 0x002c4  _tmp_line
+seg3 0x002c8  __tmp_pt
+seg3 0x008e0  __aexit_rtn
+seg3 0x008e4  ___app_type
+seg3 0x008e8  __amblksiz
+seg3 0x008f0  ___old_small_block_heap
+seg3 0x02914  ___old_sbh_threshold
+seg3 0x02918  __pctype
+seg3 0x0291c  __pwctype
+seg3 0x02920  __ctype
+seg3 0x02b24  ___mb_cur_max
+seg3 0x02b28  ___decimal_point
+seg3 0x02b2c  ___decimal_point_length
+seg3 0x02b30  ___nullstring
+seg3 0x02b34  ___wnullstring
+seg3 0x02b38  __XcptActTab
+seg3 0x02bb0  __First_FPE_Indx
+seg3 0x02bb4  __Num_FPE
+seg3 0x02bb8  __XcptActTabCount
+seg3 0x02bbc  __fpecode
+seg3 0x02bc0  ___badioinfo
+seg3 0x02bc8  __NLG_Destination
+seg3 0x02dd8  __iob
+seg3 0x03058  __cfltcvt_tab
+seg3 0x03174  _token_skip
+seg3 0x03184  _gHwnd
+seg3 0x0319c  _MainHwnd
+seg3 0x031a0  _hInst
+seg3 0x031a4  _DlgHwnd
+seg3 0x031a8  _compile
+seg3 0x031ac  _m_hMutex
+seg3 0x031b0  __aenvptr
+seg3 0x031b4  __wenvptr
+seg3 0x031b8  ___error_mode
+seg3 0x031bc  __newmode
+seg3 0x031c0  ?_pnhHeap@@3P6AHI@ZA
+seg3 0x031c8  _errno
+seg3 0x031cc  __doserrno
+seg3 0x031d0  __umaskval
+seg3 0x031d4  __osver
+seg3 0x031d8  __winver
+seg3 0x031dc  __winmajor
+seg3 0x031e0  __winminor
+seg3 0x031e4  ___argc
+seg3 0x031e8  ___argv
+seg3 0x031ec  ___wargv
+seg3 0x031f0  __environ
+seg3 0x031f4  ___initenv
+seg3 0x031f8  __wenviron
+seg3 0x031fc  ___winitenv
+seg3 0x03200  __pgmptr
+seg3 0x03204  __wpgmptr
+seg3 0x03208  __exitflag
+seg3 0x0320c  __C_Termination_Done
+seg3 0x03210  __C_Exit_Done
+seg3 0x03214  __pxcptinfoptrs
+seg3 0x03320  __adbgmsg
+seg3 0x03324  __cflush
+seg3 0x03328  __commode
+seg3 0x03340  __fmode
+seg3 0x03344  ___lc_handle
+seg3 0x0335c  ___lc_codepage
+seg3 0x03360  ___lc_collate_cp
+seg3 0x03368  _hDrop
+seg3 0x0336c  _argc
+seg3 0x03370  _argv
+seg3 0x03380  _CmdBuf
+seg3 0x03780  _CurrentDir
+seg3 0x038a0  _token
+seg3 0x03ca0  _scr
+seg3 0x2aee0  _FuncList
+seg3 0x5d000  ___mbcodepage
+seg3 0x5d010  ___mbulinfo
+seg3 0x5d01c  ___ismbcodepage
+seg3 0x5d020  __mbcasemap
+seg3 0x5d120  __mbctype
+seg3 0x5d224  ___mblcid
+seg3 0x5d228  ___piob
+seg3 0x5d240  __bufin
+seg3 0x5e240  __nstream
+seg3 0x5e260  ___pioinfo
+seg3 0x5e360  __nhandle
+seg3 0x5e364  ___env_initialized
+seg3 0x5e368  ___mbctype_initialized
+seg3 0x5e36c  ___onexitend
+seg3 0x5e370  ___onexitbegin
+seg3 0x5e374  __FPinit
+seg3 0x5e378  ___sbh_sizeHeaderList
+seg3 0x5e37c  ___sbh_indGroupDefer
+seg3 0x5e380  ___sbh_pHeaderScan
+seg3 0x5e384  ___sbh_initialized
+seg3 0x5e388  ___sbh_pHeaderDefer
+seg3 0x5e38c  ___sbh_cntHeaderList
+seg3 0x5e390  ___sbh_pHeaderList
+seg3 0x5e394  ___sbh_threshold
+seg3 0x5e398  __crtheap
+seg3 0x5e39c  ___active_heap
+seg3 0x5e3a0  __acmdln
